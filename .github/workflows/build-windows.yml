@@ -36,3 +36,5 @@ jobs:
         with:
           name: AI人物照片篩選器-Windows-x64
           path: AI人物照片篩選器/AI人物照片篩選器-Windows-x64.zip
+
+# Trigger build verification
