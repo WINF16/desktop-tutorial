@@ -1,0 +1,1 @@
+.venv/\n__pycache__/\n*.pyc\nbuild/\ndist/\n*.spec\nyolo11n.pt\n
